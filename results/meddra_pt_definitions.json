@@ -1,0 +1,375 @@
+{
+  "outcome_domains": {
+    "GI_VARICEAL_BLEED": [
+      "anal haemorrhage",
+      "bleeding varicose vein",
+      "diverticulum intestinal haemorrhagic",
+      "duodenal ulcer haemorrhage",
+      "enterocolitis haemorrhagic",
+      "gastric haemorrhage",
+      "gastric ulcer haemorrhage",
+      "gastric varices haemorrhage",
+      "gastritis haemorrhagic",
+      "gastrointestinal angiodysplasia haemorrhage",
+      "gastrointestinal haemorrhage",
+      "gastrointestinal ulcer haemorrhage",
+      "haematemesis",
+      "haematochezia",
+      "intestinal haemorrhage",
+      "large intestinal haemorrhage",
+      "lower gastrointestinal haemorrhage",
+      "mallory-weiss syndrome",
+      "melaena",
+      "oesophageal haemorrhage",
+      "oesophageal ulcer haemorrhage",
+      "oesophageal varices haemorrhage",
+      "peptic ulcer haemorrhage",
+      "rectal haemorrhage",
+      "small intestinal haemorrhage",
+      "upper gastrointestinal haemorrhage",
+      "varices oesophageal haemorrhage"
+    ],
+    "VARICEAL_BLEED": [
+      "bleeding varicose vein",
+      "gastric varices haemorrhage",
+      "oesophageal varices haemorrhage",
+      "varices oesophageal haemorrhage"
+    ],
+    "GI_PERFORATION": [
+      "colonic perforation",
+      "diverticular perforation",
+      "duodenal perforation",
+      "duodenal ulcer perforation",
+      "gastric perforation",
+      "gastric ulcer perforation",
+      "gastrointestinal perforation",
+      "ileal perforation",
+      "intestinal perforation",
+      "large intestine perforation",
+      "oesophageal perforation",
+      "peptic ulcer perforation",
+      "rectal perforation",
+      "small intestinal perforation"
+    ],
+    "ANY_MAJOR_BLEED": [
+      "bleeding varicose vein",
+      "cerebral haemorrhage",
+      "duodenal ulcer haemorrhage",
+      "enterocolitis haemorrhagic",
+      "gastric haemorrhage",
+      "gastric ulcer haemorrhage",
+      "gastric varices haemorrhage",
+      "gastrointestinal haemorrhage",
+      "gastrointestinal ulcer haemorrhage",
+      "haematemesis",
+      "haematochezia",
+      "haemoptysis",
+      "haemorrhage",
+      "haemorrhage intracranial",
+      "hepatic haemorrhage",
+      "internal haemorrhage",
+      "intestinal haemorrhage",
+      "intra-abdominal haemorrhage",
+      "intracranial tumour haemorrhage",
+      "large intestinal haemorrhage",
+      "lower gastrointestinal haemorrhage",
+      "melaena",
+      "oesophageal haemorrhage",
+      "oesophageal varices haemorrhage",
+      "peptic ulcer haemorrhage",
+      "peritoneal haemorrhage",
+      "pulmonary haemorrhage",
+      "rectal haemorrhage",
+      "shock haemorrhagic",
+      "small intestinal haemorrhage",
+      "subarachnoid haemorrhage",
+      "tumour haemorrhage",
+      "upper gastrointestinal haemorrhage"
+    ],
+    "IMH_CHOLANGITIS": [
+      "autoimmune hepatitis",
+      "cholangitis",
+      "cholangitis acute",
+      "cholangitis autoimmune",
+      "cholangitis sclerosing",
+      "cholestatic liver injury",
+      "drug-induced liver injury",
+      "hepatic necrosis",
+      "hepatitis",
+      "hepatitis acute",
+      "hepatitis cholestatic",
+      "hepatitis fulminant",
+      "hepatitis toxic",
+      "hepatocellular injury",
+      "hepatotoxicity",
+      "immune-mediated cholangitis",
+      "immune-mediated hepatic disorder",
+      "immune-mediated hepatitis",
+      "liver injury",
+      "mixed liver injury"
+    ],
+    "IMH_NARROW": [
+      "autoimmune hepatitis",
+      "cholangitis autoimmune",
+      "cholangitis sclerosing",
+      "immune-mediated cholangitis",
+      "immune-mediated hepatic disorder",
+      "immune-mediated hepatitis"
+    ],
+    "OVH_PT": [
+      "oesophageal varices haemorrhage"
+    ],
+    "UGH_PT": [
+      "upper gastrointestinal haemorrhage"
+    ],
+    "IMH_EXPLICIT": [
+      "immune-mediated hepatitis"
+    ],
+    "HE_PT": [
+      "hepatic encephalopathy"
+    ],
+    "IRAE_MYOCARDITIS": [
+      "autoimmune myocarditis",
+      "fulminant myocarditis",
+      "immune-mediated myocarditis",
+      "myocarditis"
+    ],
+    "IRAE_MYOSITIS": [
+      "immune-mediated myositis",
+      "myositis",
+      "polymyositis",
+      "rhabdomyolysis"
+    ],
+    "IRAE_MYASTHENIA": [
+      "immune-mediated myasthenia gravis",
+      "myasthenia gravis",
+      "myasthenia gravis crisis",
+      "myasthenic syndrome"
+    ],
+    "CIRRHOTIC_DECOMP_FAIL": [
+      "acute hepatic failure",
+      "acute on chronic liver failure",
+      "ascites",
+      "blood ammonia increased",
+      "chronic hepatic failure",
+      "coma hepatic",
+      "haemorrhagic ascites",
+      "hepatic cirrhosis",
+      "hepatic coma",
+      "hepatic encephalopathy",
+      "hepatic failure",
+      "hepatorenal failure",
+      "hepatorenal syndrome",
+      "hyperammonaemia",
+      "hyperammonaemic encephalopathy",
+      "malignant ascites",
+      "portal hypertension",
+      "spontaneous bacterial peritonitis",
+      "subacute hepatic failure"
+    ],
+    "HEPATIC_ENCEPH": [
+      "blood ammonia increased",
+      "coma hepatic",
+      "hepatic coma",
+      "hepatic encephalopathy",
+      "hyperammonaemia",
+      "hyperammonaemic encephalopathy"
+    ],
+    "HEPATIC_FAILURE": [
+      "acute hepatic failure",
+      "acute on chronic liver failure",
+      "chronic hepatic failure",
+      "hepatic failure",
+      "hepatorenal failure",
+      "hepatorenal syndrome",
+      "subacute hepatic failure"
+    ],
+    "IRAE_TRIAD": [
+      "autoimmune myocarditis",
+      "fulminant myocarditis",
+      "immune-mediated myasthenia gravis",
+      "immune-mediated myocarditis",
+      "immune-mediated myositis",
+      "myasthenia gravis",
+      "myasthenia gravis crisis",
+      "myasthenic syndrome",
+      "myocarditis",
+      "myositis",
+      "polymyositis",
+      "rhabdomyolysis"
+    ],
+    "PNEUMONITIS_ILD": [
+      "immune-mediated lung disease",
+      "immune-mediated pneumonitis",
+      "interstitial lung disease",
+      "organising pneumonia",
+      "pneumonitis"
+    ],
+    "IM_COLITIS": [
+      "autoimmune colitis",
+      "colitis",
+      "colitis ulcerative",
+      "enterocolitis",
+      "immune-mediated colitis",
+      "immune-mediated enterocolitis"
+    ],
+    "PROTEINURIA_NEPHROTIC": [
+      "albuminuria",
+      "glomerulonephritis",
+      "nephrotic syndrome",
+      "proteinuria",
+      "thrombotic microangiopathy",
+      "urine protein/creatinine ratio increased"
+    ],
+    "THROMBOEMBOLISM": [
+      "acute myocardial infarction",
+      "arterial thrombosis",
+      "cerebral infarction",
+      "cerebrovascular accident",
+      "deep vein thrombosis",
+      "embolism",
+      "ischaemic stroke",
+      "mesenteric vein thrombosis",
+      "myocardial infarction",
+      "portal vein thrombosis",
+      "pulmonary embolism",
+      "thrombosis",
+      "venous thrombosis"
+    ]
+  },
+  "negative_control_pts_30": [
+    "Cholelithiasis",
+    "Nephrolithiasis",
+    "Toothache",
+    "Cataract",
+    "Deafness",
+    "Renal cyst",
+    "Rib fracture",
+    "Skin abrasion",
+    "Tooth disorder",
+    "Osteoarthritis",
+    "Hernia",
+    "Skin laceration",
+    "Spinal osteoarthritis",
+    "Thermal burn",
+    "Road traffic accident",
+    "Large intestine polyp",
+    "Tooth loss",
+    "Benign prostatic hyperplasia",
+    "Glaucoma",
+    "Umbilical hernia",
+    "Inguinal hernia",
+    "Diverticulum intestinal",
+    "Hydrocele",
+    "Intervertebral disc protrusion",
+    "Ligament sprain",
+    "Hiatus hernia",
+    "Abdominal hernia",
+    "Dental caries",
+    "Dermal cyst",
+    "Synovial cyst"
+  ],
+  "medication_error_exclusion_regex": "medication error|drug administration error|product administration error|prescribing error|product prescribing error|dispensing error|product dispensing error|preparation error|product preparation error|monitoring error|wrong drug|wrong dose|wrong technique|wrong schedule|wrong product|wrong route|wrong strength|wrong patient|incorrect dose|incorrect product|incorrect route|inappropriate schedule|dose omission|omission issue|underdose|overdose|product confusion|drug name confusion|off label use|suspected off label use|unapproved indication|intentional product use issue|intentional product misuse|product use issue|expired product|counterfeit|intercepted medication|circumstance or information capable of leading to medication error|extra dose administered|booster dose missed|product storage error|device use error",
+  "top_excluded_mederr_pts": [
+    [
+      "Off label use",
+      3468
+    ],
+    [
+      "Intentional product use issue",
+      545
+    ],
+    [
+      "Drug effective for unapproved indication",
+      229
+    ],
+    [
+      "Product use in unapproved indication",
+      199
+    ],
+    [
+      "Inappropriate schedule of product administration",
+      185
+    ],
+    [
+      "Product use issue",
+      142
+    ],
+    [
+      "Drug ineffective for unapproved indication",
+      80
+    ],
+    [
+      "Suspected off label use",
+      69
+    ],
+    [
+      "Drug dose omission",
+      54
+    ],
+    [
+      "Product dose omission issue",
+      54
+    ],
+    [
+      "Incorrect dose administered",
+      43
+    ],
+    [
+      "Product dose omission",
+      39
+    ],
+    [
+      "Incorrect route of drug administration",
+      29
+    ],
+    [
+      "Prescribed underdose",
+      26
+    ],
+    [
+      "Underdose",
+      23
+    ],
+    [
+      "Wrong technique in product usage process",
+      23
+    ],
+    [
+      "Overdose",
+      12
+    ],
+    [
+      "Accidental overdose",
+      12
+    ],
+    [
+      "Intentional product misuse",
+      12
+    ],
+    [
+      "Intentional dose omission",
+      12
+    ],
+    [
+      "Incorrect product administration duration",
+      12
+    ],
+    [
+      "Product prescribing error",
+      12
+    ],
+    [
+      "Inappropriate schedule of drug administration",
+      9
+    ],
+    [
+      "Medication error",
+      7
+    ],
+    [
+      "Expired product administered",
+      6
+    ]
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "generated_utc": "2026-12-11T15:43:44Z",
+  "file_count": 17,
+  "files": {
+    "primary/faers_global_background_30negctrl.json": "2789848dbef489a292e0ee6d978e4a41b76543622e25fba8afe3cb339a2a837f",
+    "primary/faers_hcc_cases_atezo_bev.json.gz": "950bf463e9d8c070add3f2dda484dcc33f79b9d888589adb5c40b9bab554681f",
+    "primary/faers_hcc_cases_durva_treme.json.gz": "0db8df08f275e00a67706de920404c065c5aa5f1f2bff89d9736e3979c4c0d9c",
+    "primary/faers_hcc_cases_lenvatinib.json.gz": "f30f70ffcf6724b69de52da8af8a7807ff911c7d464d5f3aff25b5a871d30303",
+    "primary/faers_hcc_cases_nivo_ipi.json.gz": "375b0f1d2f2ec4003c90ddff9c843a22d0597186d76143ca2f8c59a49849329f",
+    "primary/faers_hcc_cases_sorafenib.json.gz": "924256adb7364476644d05f70ce106c2d0c5ee96b585459f107530ab5e24abe3",
+    "primary/faers_hcc_indication_all_cases.jsonl.gz": "2e17e7cbd1eb2cf9476134010a3529f30dd0dca3c8798ced2f45be58f5b64312",
+    "primary/faers_hcc_indication_download_audit.json": "7f35e55b754a59040c3edecd15e3dad32ca0aede5ab290aa9e271d97b4c678b0",
+    "primary/faers_hcc_summary_counts.json": "64354843af5a281eaa9f5509d4c4b78894ac795df3ca8db7defcf21de883898d",
+    "validation/EXTERNAL_DATABASE_ACCESS_AUDIT.json": "c2e1afc8fd6085668037cfe9f3cb106184c8c0fab87ce08a4228487aaf68d957",
+    "validation/MANUAL_DOWNLOAD_NOTES.md": "72bb45a576f6e042df0724f90e0ffe02df96ef26cda2025d2ca0084384a04127",
+    "validation/ctgov_7_1l_hcc_rcts.json": "764cbe9785249cb0c04862121f82b6bc9d6c00cd0ae56a95ccd2e74b2ba243d7",
+    "validation/ctgov_7_1l_hcc_rcts_summary.csv": "fe30eecbc987280e98d69a58afbea2c8b04c37b1e6b68308bc26318ca05926ed",
+    "validation/ctgov_rationale301_NCT03412773.json": "1df2f2ab49e30c6485d67a8b23df3da40ae836545b2ccd6b5ab5e69ff7ab2f81",
+    "validation/fda_uspi_labels_11_products.json": "f26e8ad130f3687f35785877d0f060d31b62db1a5da9a9d9f0562f279c7ab57a",
+    "validation/health_canada_vigilance_ckan_metadata.json": "7b0469a066f8e919ad33d9cbae487bbc50c8719c3af0f584a4ad73ad5f9856e6",
+    "validation/pmda_jader_portal_snapshot.html": "9db286e3289f349b7ee6233bcbf4effab0f5f2976601ca52f7c41ab5ea800242"
+  }
+}
