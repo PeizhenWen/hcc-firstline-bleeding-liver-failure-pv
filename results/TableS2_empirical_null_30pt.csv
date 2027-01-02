@@ -1,0 +1,12 @@
+contrast,exp,comp,n_exp,n_comp,n_nonzero_neg_pts,neg_events_exp,neg_events_comp,mu_null,sigma_null,mu_boot_lo,mu_boot_hi,calibration_applied
+AtezoBev_vs_DurvaTreme,Atezo+Bev,Durva+Treme,6434,1428,22,57,3,1.10575,0.0,0.49256,1.95313,False
+AtezoBev_vs_NivoIpi,Atezo+Bev,Nivo+Ipi,6434,558,22,57,4,0.16774,0.0,-0.64308,1.35728,False
+AtezoBev_vs_Lenvatinib,Atezo+Bev,Lenvatinib,6434,4489,24,57,34,0.1497,0.0,-0.30447,0.59692,False
+AtezoBev_vs_Sorafenib,Atezo+Bev,Sorafenib,6434,4405,30,57,76,-0.64726,0.4406,-1.11101,-0.11524,True
+DurvaTreme_vs_Lenvatinib,Durva+Treme,Lenvatinib,1428,4489,19,3,34,-0.97257,0.0,-1.91938,-0.06084,False
+DurvaTreme_vs_Sorafenib,Durva+Treme,Sorafenib,1428,4405,27,3,76,-1.6463,0.0,-2.45035,-1.06075,False
+NivoIpi_vs_DurvaTreme,Nivo+Ipi,Durva+Treme,558,1428,5,4,3,0.77957,0.0,-0.5185,1.75699,False
+Lenvatinib_vs_Sorafenib,Lenvatinib,Sorafenib,4489,4405,29,34,76,-0.78985,0.0,-1.23207,-0.43943,True
+Tislelizumab_vs_Sorafenib,Tislelizumab,Sorafenib,122,4405,27,1,76,-0.40145,0.0,-0.91857,0.24203,False
+Cabozantinib_vs_Sorafenib,Cabozantinib,Sorafenib,2432,4405,27,26,76,-0.45524,0.0,-0.9253,-0.06626,True
+Regorafenib_vs_Sorafenib,Regorafenib,Sorafenib,479,4405,27,3,76,-0.77366,0.0,-1.55283,-0.27287,False

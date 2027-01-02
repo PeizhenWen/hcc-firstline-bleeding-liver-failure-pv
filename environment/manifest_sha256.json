@@ -1,0 +1,78 @@
+{
+  "code/cross_verify_py_r.py": {
+    "bytes": 20776,
+    "sha256": "1bcc56d75a7c8f89e530b4fb241434200727b30af1b4f6c0bec1e4f41c67d395"
+  },
+  "code/cross_verify_r.R": {
+    "bytes": 12824,
+    "sha256": "9bf962ef589736bbb29122d4a3e0e403ec0afd8ca14eee40f70d802cc57e80c5"
+  },
+  "code/stage1_analyze.py": {
+    "bytes": 113948,
+    "sha256": "ba3852381cb6d2e11d2903ffc8ea0ab908a4ecdf196fbf406f3e43e5e2138409"
+  },
+  "code/stage1_download.py": {
+    "bytes": 10188,
+    "sha256": "f2e6a1260d4703f936b6a9a69619df4422ee81ad560297ad47640bfc61e44943"
+  },
+  "code/stage2_generate_figures.py": {
+    "bytes": 47258,
+    "sha256": "bb657521f8337c1c808c58e94ca1b329e3079678ea9b31ae79fe35dd90d7fd38"
+  },
+  "code/tnr_nogrid_mpl.py": {
+    "bytes": 1457,
+    "sha256": "80bc5d09e0b8fc24132f0c37ee48a22b65580d91ec23cf7a09fd206c304aa288"
+  },
+  "results/Table1_regimen_baseline.csv": {
+    "bytes": 3747,
+    "sha256": "9acaf3f6c0c4ca97b658311ca70ce2700852cdbe4c51c8b65c5de35600d8d858"
+  },
+  "results/Table2_active_comparator_tradeoffs.csv": {
+    "bytes": 14101,
+    "sha256": "6fb3f167b0b67b675db4d7e18fca1873157b7d96d42dba7bd87c46ef86fc9c83"
+  },
+  "results/Table3_rct_uspi_calibration.csv": {
+    "bytes": 1719,
+    "sha256": "fb0559fd93503715af58e87de6f160e6e1eae92333e02c2be89cce98cb7add65"
+  },
+  "results/TableS2_empirical_null_30pt.csv": {
+    "bytes": 1227,
+    "sha256": "58a4dbfbc1a6a6f416683977449340b5fb1a261adbfa930c672c7176a8cf185f"
+  },
+  "results/TableS3_weibull_tto_windows.csv": {
+    "bytes": 9017,
+    "sha256": "878352d2c8b1ea7486ac85c5a6e5e6e2c039d1aa3134ce59e4f4858afdae1bc6"
+  },
+  "results/TableS4_tto_missingness_smd.csv": {
+    "bytes": 1154,
+    "sha256": "6cdcda7d787997f2509586c4273ce1417c3357c1cfec0adf9174af7957fa2ff8"
+  },
+  "results/TableS5_ddi_concomitant.csv": {
+    "bytes": 2485,
+    "sha256": "19472ed1d52be4548d9dec6f5acfae5b0c7f67bd7bbe8dd0d0df088e570f652e"
+  },
+  "results/TableS6_multiverse_32specs.csv": {
+    "bytes": 14700,
+    "sha256": "c4c912e842420633cdda4e8aac0dfaae329cb0fcd8c4d0e48b9d8015d4965661"
+  },
+  "results/TableS7_regional_replication.csv": {
+    "bytes": 690,
+    "sha256": "b9fa37affd41af51a3d82049c4ad63320a10b25ce517324bad825ab98ce57d64"
+  },
+  "results/full_precision_verification_py.json": {
+    "bytes": 77093,
+    "sha256": "559bbe164ac251e2a30b2c3f76cf3413b6cc86036beaf9c791ca52d326281dad"
+  },
+  "results/master_results.json": {
+    "bytes": 561433,
+    "sha256": "06644f0904124fc2809bb34967f53ffefa24d24fef3a340458872279f705013f"
+  },
+  "results/meddra_pt_definitions.json": {
+    "bytes": 9877,
+    "sha256": "609e6b9ef5fdba850b4cfba48fb20a558bc1dd6a8669eca6e93cedd1148b7f5f"
+  },
+  "results/r_cross_verify_453.json": {
+    "bytes": 23508,
+    "sha256": "2c149ebf73afde9e16ce59f3a2ded2b6c48eb5b04b388872b4860ad20425b9eb"
+  }
+}
